@@ -1,0 +1,32 @@
+/* task1/styles.css */
+/* Общие правила */
+*{box-sizing:border-box;font-family: Arial, sans-serif}
+body{margin:0;background:#f5f7fb;color:#222}
+.page{max-width:1000px;margin:0 auto}
+
+
+/* Header */
+.site-header{background:#2d6cdf;color:#fff;padding:20px 15px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+.site-header h1{margin:0;font-size:28px}
+
+
+/* Navbar */
+.navbar{background:#fff;padding:10px 15px;border-bottom:4px solid #e6eefc}
+.navbar a{margin-right:18px;text-decoration:none;padding:8px 10px;border-radius:4px;color:#2d6cdf}
+.navbar a:hover{background:#2d6cdf;color:#fff}
+
+
+/* Middle area: sidebar (float left) and main content (float right) */
+.middle{padding:20px}
+.sidebar{float:left;width:25%;background:#fff;padding:15px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.06);border:1px solid #e8eefc}
+.main-content{float:right;width:70%;background:#fff;padding:18px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.06);border:1px solid #e8eefc}
+.clearfix{clear:both}
+
+
+/* Footer */
+.site-footer{text-align:center;padding:12px 15px;background:#eef6ff;margin-top:18px;border-top:1px solid #dbeffc}
+
+
+/* Вспомогательные */
+.sidebar ul{padding-left:18px}
+.sidebar li{margin-bottom:8px}
